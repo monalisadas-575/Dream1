@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: Dream
+
+xxxx:
+  uri: mongodb://localhost:27017
+  host: localhost
+  port: 27017
+  database: factoryDatabase
